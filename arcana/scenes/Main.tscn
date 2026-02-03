@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://bvx8q3w2y5m8r"]
+
+[ext_resource type="PackedScene" uid="uid://c8y4j2w5yam3p" path="res://scenes/player/Player.tscn" id="1_player"]
+[ext_resource type="PackedScene" uid="uid://j4c2r8x6z9m5v" path="res://scenes/ui/UI.tscn" id="2_ui"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_player")]
+position = Vector2(576, 324)
+
+[node name="EnemySpawner" type="Node2D" parent="."]
+position = Vector2(100, 50)
+
+[node name="Label" type="Label" parent="EnemySpawner"]
+offset_left = -40.0
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 5.0
+text = "SPAWNER"
+horizontal_alignment = 1
+
+[node name="ProjectileManager" type="Node2D" parent="."]
+position = Vector2(1000, 50)
+
+[node name="Label" type="Label" parent="ProjectileManager"]
+offset_left = -50.0
+offset_top = -20.0
+offset_right = 50.0
+offset_bottom = 5.0
+text = "PROJECTILES"
+horizontal_alignment = 1
+
+[node name="UI" parent="." instance=ExtResource("2_ui")]

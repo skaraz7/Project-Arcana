@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://f8z6m4y7x3p5r"]
+
+[ext_resource type="Script" path="res://scripts/projectiles/projectile.gd" id="1_c6d7e"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_projectile"]
+size = Vector2(12, 12)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_projectile"]
+radius = 6.0
+
+[node name="Projectile" type="Area2D"]
+script = ExtResource("1_c6d7e")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 0.3, 1)
+texture = SubResource("PlaceholderTexture2D_projectile")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_projectile")
